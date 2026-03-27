@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merit Mahesh | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="grid-overlay"></div>
+    <div class="glow-orb orb-one"></div>
+    <div class="glow-orb orb-two"></div>
+
+    <header class="hero-section">
+        <div class="profile-container">
+            <img src="https://i.ibb.co/cS0vHRHz/profile.jpg" alt="Merit Mahesh" class="profile-pic">
+            <p class="kicker">Portfolio // 2026</p>
+            <h1 class="name">Merit Mahesh</h1>
+            <p class="tagline">BCA Student | Web Developer</p>
+            <div class="hero-links">
+                <a href="#contact" class="hero-btn">Contact</a>
+                <a href="/admin" class="hero-btn secondary-btn" target="_blank" rel="noopener noreferrer">Admin</a>
+            </div>
+            <p class="visitor-count">Visitors: <span id="visitorCount">Loading...</span></p>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-section panel">
+            <h2>About Me</h2>
+            <p>
+                I am a BCA student with a strong interest in web development and modern technologies.
+                I enjoy building clean, responsive, and user-friendly websites using front-end and back-end tools.
+                I continuously improve my skills through hands-on practice and professional certifications.
+            </p>
+        </section>
+
+        <section class="skills-section panel">
+            <h2>Skills</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <div class="slide">HTML5</div>
+                    <div class="slide">CSS3</div>
+                    <div class="slide">JavaScript</div>
+                    <div class="slide">Node.js</div>
+                    <div class="slide">Git & GitHub</div>
+                    <div class="slide">MySQL</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="certifications-section panel">
+            <h2>Certifications</h2>
+            <ul class="cert-list">
+                <li class="gradient-text">HTML5 - The Language</li>
+                <li class="gradient-text">Front End Web Developer Certification</li>
+                <li class="gradient-text">CSS3 Certification - Infosys</li>
+                <li class="gradient-text">Node.js Certification</li>
+                <li class="gradient-text">The Complete Git Guide - Udemy</li>
+            </ul>
+        </section>
+
+        <section class="contact-section panel" id="contact">
+            <div class="contact-box">
+                <h2>Contact Me</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>25bcaa44@kristujayanti.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 9747435120</span>
+                    </div>
+                </div>
+
+                <form id="contactForm">
+                    <div class="input-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+                <p id="formStatus" class="form-status" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Merit Mahesh. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
